@@ -1,0 +1,5 @@
+
+LATITUDE = 24.8607
+LONGITUDE = 67.0011
+
+TIMEZONE = "Asia/Karachi"
