@@ -16,7 +16,7 @@ CORS(app)
 
 
 @app.route("/api/roof")
-def roof_data():
+def roof_data()
 
     result = calculate_roof_area(50, 38)
 
